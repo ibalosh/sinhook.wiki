@@ -1,3 +1,5 @@
+You can generate any number of webhook request URLs locally.
+
 Example CURL webhook request:
 
 ```
