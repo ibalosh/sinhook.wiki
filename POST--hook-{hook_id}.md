@@ -1,4 +1,4 @@
-This endpoint accepts data send requests. 
+This endpoint accepts POST data requests. 
 
 **Example**
 
