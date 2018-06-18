@@ -6,6 +6,6 @@
 
 ## Features overview
 
-* [Email sending](https://github.com/wildbit/postmark-java/wiki/Email-sending)
+* [Generate webhook URLS](https://github.com/ibalosh/sinhook/wiki/Generate-webhook-URLs)
 * [Bounces](https://github.com/wildbit/postmark-java/wiki/Bounces)
 * [Templates](https://github.com/wildbit/postmark-java/wiki/Templates)
