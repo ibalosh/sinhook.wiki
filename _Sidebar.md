@@ -12,4 +12,5 @@
 * [DELETE /hook/{hook_id}](https://github.com/ibalosh/sinhook/wiki/-DELETE--hook-%7Bhook_id%7D)
 * [PUT /hook/{hook_id}](https://github.com/ibalosh/sinhook/wiki/PUT--hook-%7Bhook_id%7D)
 * [POST GET hook delay {seconds}](https://github.com/ibalosh/sinhook/wiki/POST-GET--hook-delay-%7Bseconds%7D)
+* [POST/GET /hook/status/{code}](https://github.com/ibalosh/sinhook/wiki/POST-GET--hook-status-%7Bcode%7D)
 
