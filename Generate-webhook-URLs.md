@@ -1,12 +1,12 @@
 You can generate any number of webhook request URLs locally.
 
-Example CURL webhook request:
+**Example CURL webhook request**
 
 ```
 curl -X POST 'http://localhost:8888/hook/generate'
 ```
 
-Example request response:
+**Example request response**
 
 ```
 {
@@ -15,7 +15,7 @@ Example request response:
 }
 ```
 
-Querystring parameters:
+**Querystring parameters**
 
 * name={endpoint_name} - allows you to create endpoint with specific name
 
