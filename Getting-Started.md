@@ -9,4 +9,6 @@ This should start up the application on your side and you should be able to acce
 
 `curl -X POST https://localhost/hook/generate?name=test`
 
+With that call you generated a new webhook test URL, and you should see a response message like this:
+
 `{"Message":"New webhook endopint created.","HookUrl":"https://localhost/hook/test"}`
