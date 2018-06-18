@@ -6,6 +6,6 @@
 
 ## Features overview
 
-* [Generate webhook URLS](https://github.com/ibalosh/sinhook/wiki/Generate-webhook-URLs)
+* [Generate webhook URLs](https://github.com/ibalosh/sinhook/wiki/Generate-webhook-URLs)
 * [Bounces](https://github.com/wildbit/postmark-java/wiki/Bounces)
 * [Templates](https://github.com/wildbit/postmark-java/wiki/Templates)
