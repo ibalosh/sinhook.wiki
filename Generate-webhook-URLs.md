@@ -1,10 +1,14 @@
 Example CURL webhook request:
 
-```curl -X POST 'http://localhost:8888/hook/generate'```
+```
+curl -X POST 'http://localhost:8888/hook/generate'
+```
 
 Example request response:
 
-```{
+```
+{
     "Message":"New webhook endopint created.",
     "HookUrl":"http://localhost:8888/hook/20bf06f7-aa94-a3ec-89cd-7710f1e1fc83"
-}```
+}
+```
