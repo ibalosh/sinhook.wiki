@@ -12,3 +12,5 @@ This should start up the application on your side and you should be able to acce
 With that call you generated a new webhook test URL, and you should see a response message like this:
 
 `{"Message":"New webhook endopint created.","HookUrl":"https://localhost/hook/test"}`
+
+You should be ready now to use the sinhook app, feel free to checkout wiki pages in more detail to see what you can do with the app.
