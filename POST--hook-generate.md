@@ -1,4 +1,5 @@
-You can generate any number of webhook request URLs locally.
+This endpoint allows you to create webhook endpoint that you can use for testing individually.
+You can generate any number of webhook request URLs.
 
 **Example**
 
