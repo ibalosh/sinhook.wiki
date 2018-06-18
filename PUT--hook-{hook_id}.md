@@ -2,9 +2,9 @@ This endpoint let's you add additional response options to POST/GET /hook/{hook_
 
 **Querystring parameters**
 
-* clear - allows you to clear all data or responses from the endpoint. Possible values: 'data','response', 'data,response'
-* response_status - allows you to set http status to X number for each next POST/GET request to /hook/{hook_id}
-* response_delay - allows you to set delayed response for X seconds for each next POST/GET request to /hook/{hook_id}
+* **clear** - allows you to clear all data or responses from the endpoint. Possible values: 'data','response', 'data,response'
+* **response_status** - allows you to set http status to X number for each next POST/GET request to /hook/{hook_id}
+* **response_delay** - allows you to set delayed response for X seconds for each next POST/GET request to /hook/{hook_id}
 
 *Example CURL webhook request - http response 500, response delay 3 seconds*
 
