@@ -7,5 +7,3 @@
 ## Features overview
 
 * [POST /hook/generate](https://github.com/ibalosh/sinhook/wiki/POST--hook-generate)
-* [Bounces](https://github.com/wildbit/postmark-java/wiki/Bounces)
-* [Templates](https://github.com/wildbit/postmark-java/wiki/Templates)
