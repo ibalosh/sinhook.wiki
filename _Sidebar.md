@@ -7,3 +7,5 @@
 ## Features overview
 
 * [POST /hook/generate](https://github.com/ibalosh/sinhook/wiki/POST--hook-generate)
+* [POST /hook/{hook_id}](https://github.com/ibalosh/sinhook/wiki/POST--hook-%7Bhook_id%7D)
+
