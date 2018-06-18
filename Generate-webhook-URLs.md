@@ -17,5 +17,11 @@ Example request response:
 
 Querystring parameters:
 
-* name - allows you to create endpoint with specific name
+* name={endpoint_name} - allows you to create endpoint with specific name
+
+Example CURL webhook request:
+
+```
+curl -X POST 'http://localhost:8888/hook/generate?name=test'
+```
 
