@@ -14,3 +14,8 @@ Example request response:
     "HookUrl":"http://localhost:8888/hook/20bf06f7-aa94-a3ec-89cd-7710f1e1fc83"
 }
 ```
+
+Querystring parameters:
+
+* name - allows you to create endpoint with specific name
+
