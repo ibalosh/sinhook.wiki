@@ -1,3 +1,9 @@
+**Endpoint**
+
+/hook/{hook_id} - DELETE
+
+**Description**
+
 This endpoint let's you delete an existing endpoint.
 
 **Example**
