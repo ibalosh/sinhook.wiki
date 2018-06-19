@@ -1,3 +1,9 @@
+**Endpoint**
+
+/hook/{hook_id} - POST
+
+**Description**
+
 This endpoint accepts POST data requests. 
 
 **Example**
