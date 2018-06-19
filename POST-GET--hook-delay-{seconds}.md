@@ -1,13 +1,14 @@
 This endpoint let's you return a delayed response after X seconds.
 
+**Example**
 
-*Example CURL webhook request - http response 500, response delay 3 seconds*
+*Request*
 
 ```
 curl -X GET 'http://localhost:8888/hook/delay/2'
 ```
 
-*Example request response*
+*Response*
 
 ```
 {
