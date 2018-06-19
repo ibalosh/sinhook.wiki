@@ -1,3 +1,9 @@
+**Endpoint**
+
+/hook/{hook_id} - PUT
+
+**Description**
+
 This endpoint let's you add additional response options to POST/GET /hook/{hook_id} endpoints. For example, you could set additional response to be a delay in response of 5 seconds.
 
 **Querystring parameters**
