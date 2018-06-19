@@ -26,7 +26,7 @@ CURL -X PUT 'http://localhost:8888/hook/8a85d917-22af-7928-a4e1-148c980b3bc8?res
 
 *Request*
 
-In this example, http response is set to 500, response delay is set to 3 seconds.
+In this example, any http and delayed responses are cleared and set to default (status 200, delay 0 seconds).
 
 ```
 CURL -X PUT 'http://localhost:8888/hook/8a85d917-22af-7928-a4e1-148c980b3bc8?clear=data,response' -d ''"
