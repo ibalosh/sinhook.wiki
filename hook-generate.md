@@ -1,3 +1,9 @@
+**Endpoint**
+
+/hook/generate - POST
+
+**Description**
+
 This endpoint allows you to create webhook endpoint that you can use individually for testing.
 You can generate any number of webhook request URLs.
 
