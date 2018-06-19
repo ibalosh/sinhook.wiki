@@ -1,3 +1,9 @@
+Endpoint
+
+/hook/{hook_id} - GET
+
+Description
+
 This endpoint let's you retrieve data from the endpoint.
 
 **Example**
