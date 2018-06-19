@@ -9,7 +9,7 @@ You can generate any number of webhook request URLs.
 curl -X POST 'http://localhost:8888/hook/generate'
 ```
 
-*Request response*
+*Response*
 
 ```
 {
@@ -26,5 +26,14 @@ curl -X POST 'http://localhost:8888/hook/generate'
 
 ```
 curl -X POST 'http://localhost:8888/hook/generate?name=test'
+```
+
+*Response*
+
+```
+{
+    "Message":"New webhook endopint created.",
+    "HookUrl":"http://localhost:8888/hook/test"
+}
 ```
 
