@@ -1,6 +1,6 @@
 Getting started with Sinhook is very easy. In order to start, run the following commands on your local machine in the root folder of the Sinhook application:
 
-```
+``` shell
 bundle install
 rackup -p 8888
 ```
