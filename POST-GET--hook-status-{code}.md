@@ -1,3 +1,9 @@
+**Endpoint**
+
+/hook/status/{code} - POST/GET
+
+**Description**
+
 This endpoint let's you return a specific HTTP status.
 
 **Example**
