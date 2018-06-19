@@ -1,15 +1,15 @@
-This endpoint allows you to create webhook endpoint that you can use for testing individually.
+This endpoint allows you to create webhook endpoint that you can use individually for testing.
 You can generate any number of webhook request URLs.
 
 **Example**
 
-*Example CURL webhook request*
+*CURL webhook request*
 
 ```
 curl -X POST 'http://localhost:8888/hook/generate'
 ```
 
-*Example request response*
+*Request response*
 
 ```
 {
@@ -22,7 +22,7 @@ curl -X POST 'http://localhost:8888/hook/generate'
 
 * name={endpoint_name} - allows you to create endpoint with specific name
 
-*Example CURL webhook request*
+*CURL webhook request*
 
 ```
 curl -X POST 'http://localhost:8888/hook/generate?name=test'
