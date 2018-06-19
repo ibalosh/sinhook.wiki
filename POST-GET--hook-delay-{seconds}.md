@@ -1,3 +1,9 @@
+**Endpoint**
+
+/hook/delay/{seconds} - POST/GET
+
+**Description**
+
 This endpoint let's you return a delayed response after X seconds.
 
 **Example**
