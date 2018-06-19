@@ -3,7 +3,7 @@ You can generate any number of webhook request URLs.
 
 **Example**
 
-*CURL webhook request*
+*Request*
 
 ```
 curl -X POST 'http://localhost:8888/hook/generate'
@@ -22,7 +22,7 @@ curl -X POST 'http://localhost:8888/hook/generate'
 
 * name={endpoint_name} - allows you to create endpoint with specific name
 
-*CURL webhook request*
+*Request*
 
 ```
 curl -X POST 'http://localhost:8888/hook/generate?name=test'
