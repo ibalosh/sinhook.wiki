@@ -7,7 +7,7 @@
 ## Features overview
 
 * [/hook/generate (POST)](https://github.com/ibalosh/sinhook/wiki/POST-hook-generate)
-* [POST /hook/{hook_id}](https://github.com/ibalosh/sinhook/wiki/POST--hook-%7Bhook_id%7D)
+* [/hook/{hook_id} (POST)](https://github.com/ibalosh/sinhook/wiki/POST--hook-%7Bhook_id%7D)
 * [GET /hook/{hook_id}](https://github.com/ibalosh/sinhook/wiki/GET--hook-%7Bhook_id%7D)
 * [DELETE /hook/{hook_id}](https://github.com/ibalosh/sinhook/wiki/-DELETE--hook-%7Bhook_id%7D)
 * [PUT /hook/{hook_id}](https://github.com/ibalosh/sinhook/wiki/PUT--hook-%7Bhook_id%7D)
