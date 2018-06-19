@@ -36,6 +36,6 @@ CURL -X PUT 'http://localhost:8888/hook/8a85d917-22af-7928-a4e1-148c980b3bc8?cle
 
 ```
 {
-    "Message":"Status and response set to default."
+"Message":"Cleared data. Cleared response modifications."
 }
 ```
