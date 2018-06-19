@@ -1,15 +1,17 @@
 This endpoint let's you return a specific HTTP status.
 
-*Example CURL webhook request*
+**Example**
+
+*Request*
 
 ```
-curl -X GET 'http://localhost:8888/hook/delay/2'
+curl -X GET 'http://localhost:8888/hook/status/500'
 ```
 
-*Example request response*
+*Response*
 
 ```
 {
-  curl -X GET 'http://localhost:8888/hook/status/500'
+    "Message":"Returned status: 500."
 }
 ```
