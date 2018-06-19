@@ -1,8 +1,8 @@
-Endpoint
+**Endpoint**
 
 /hook/{hook_id} - GET
 
-Description
+**Description**
 
 This endpoint let's you retrieve data from the endpoint.
 
